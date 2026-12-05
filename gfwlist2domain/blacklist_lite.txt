@@ -18079,6 +18079,7 @@ opac-project.eu
 open-assistant.io
 openai.com
 openai.org
+openaimerge.com
 openallweb.com
 openamt.com
 openapiplatform.com
@@ -20981,6 +20982,7 @@ seapuff.com
 search.com
 search.google
 search.xxx
+searchgpt.com
 searchlightpictures.com
 searchtruth.com
 searx.me
