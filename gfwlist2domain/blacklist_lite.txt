@@ -2218,6 +2218,7 @@ arewereadyyet.com
 areyoucreditwise.com
 argo-bdp.com
 argotunnel.com
+arhivach.ng
 aria.ms
 arirangmeari.com
 ark.to
@@ -23473,6 +23474,7 @@ timesnownews.com
 timestalks.com
 timeweb.cloud
 timeweb.com
+timeweb.org
 timeweb.tech
 timewebcloud.kz
 timi1.me
@@ -23997,6 +23999,8 @@ tvunetworks.com
 tw-blog.com
 tw-npo.org
 tw01.org
+tw1.ru
+tw1.su
 tw985.com
 twaitter.com
 twapperkeeper.com
@@ -24006,6 +24010,7 @@ twavking.com
 twbbs.org
 twbbs.tw
 twblogger.com
+twc1.net
 twcomix.com
 twcstorage.ru
 twdvd.com
@@ -24302,6 +24307,7 @@ uncyclopedia.tw
 underhentai.net
 underlords.com
 underwoodammo.com
+undetectable.ai
 unext-info.jp
 unext.jp
 unfiltered.news
@@ -25081,6 +25087,7 @@ vmwxw.com
 vnanchoi.ca
 vnet.link
 vnware.net
+vo.live
 voa.gov
 voa.mobi
 voaafaanoromoo.com
@@ -25615,6 +25622,7 @@ website-files.com
 website.new
 websitepulse.com
 websnapr.com
+webtm.ru
 webtoons.com
 webtoonscorp.com
 webtype.com
@@ -27096,6 +27104,7 @@ youtooz.com
 youtrack.cloud
 youtrannytube.com
 youtu.be
+youtube-3rd-party.com
 youtube-nocookie.com
 youtube.ae
 youtube.al
