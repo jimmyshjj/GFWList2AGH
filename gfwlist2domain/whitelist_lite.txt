@@ -8673,7 +8673,6 @@ acewill.net
 acfechina.org
 acflow.com
 acftu.org
-acfun.cn
 acfun.com
 acfun.net
 acfun.tv
@@ -16574,6 +16573,7 @@ bytedanceapi.com
 bytedancehermestest.com
 bytedanceoss.net
 bytedancevod.com
+bytedapm.com
 bytedcdn.com
 bytedeliver.com
 bytedgames.com
@@ -18473,7 +18473,6 @@ ceydz.com
 ceyice.net
 ceyige.com
 cezhu.net
-cf-china.info
 cf-ns.com
 cf-ns.net
 cf-ns.site
@@ -21522,12 +21521,9 @@ clouddream.net
 cloudencent.com
 cloudflare-cn.com
 cloudflare.fun
-cloudflareanycast.net
 cloudflarecn.net
-cloudflareglobal.net
 cloudflareinsights-cn.com
 cloudflareip.com
-cloudflareperf.com
 cloudflareprod.com
 cloudflarestaging.com
 cloudflarestoragegw.com
@@ -34626,6 +34622,7 @@ gara.cc
 gardencn.com
 gardenhotel.com
 gardenhotelshanghai.com
+garmin.com
 garmuri.com
 garnoc.com
 garnor.com
@@ -60860,6 +60857,7 @@ lzzy.net
 lzzyy.com
 m-edu.com
 m-hero.com
+m-team.cc
 m1.run
 m123.com
 m12315.com
@@ -69353,8 +69351,6 @@ pgive.com
 pgjcqm.com
 pgjxo.com
 pgl-world.com
-pglstatp-sdk-toutiao.com
-pglstatp-snssdk-toutiao.com
 pglstatp-toutiao-b.com
 pglstatp-toutiao.com
 pgmcatalyst.com
@@ -85682,6 +85678,8 @@ tik-tokapi.com
 tik2019.com
 tikersport.com
 tikmob.com
+tiktokd.net
+tiktokd.org
 tiktoknewaccount.com
 tiktokrow-cdn.com
 tikv.org
@@ -101122,7 +101120,6 @@ youchuhuodong.com
 youcloud.com
 youdajx.com
 youdao.com
-youdaoads.com
 youdaocaifu.com
 youdaochem.com
 youdas.com
