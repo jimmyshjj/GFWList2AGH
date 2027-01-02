@@ -1483,6 +1483,7 @@ airbnb.travel
 airconsole.com
 aircrack-ng.org
 aire-wharf-coll.ac.uk
+airforce.com
 airgonetworks.com
 airgunstudio.com
 airhorn.solutions
@@ -8794,6 +8795,7 @@ deeside.ac.uk
 deezer.com
 defac.ac.uk
 defenceacademy.ac.uk
+defense.gov
 definebabe.com
 definefetish.com
 degruyter.com
@@ -9619,6 +9621,7 @@ dogfart.com
 dogfartnetwork.com
 dogmovie.net
 dogofcum.com
+dogpile.com
 dogslife.ac.uk
 dogspics.net
 doh.opendns.com
@@ -11326,6 +11329,7 @@ eyevio.jp
 eyny.com
 ezpc.tk
 ezpeer.com
+ezsub.com
 ezua.com
 f-boro-sfc.ac.uk
 f-dro1d.org
@@ -14552,6 +14556,7 @@ hacg.in
 hacg.li
 hacg.me
 hacg.red
+hack.chat
 hackasaurus.org
 hackday.com.au
 hacken.cc
@@ -14917,6 +14922,7 @@ heiliao.com
 heiliao88.com
 heinlondon.ac.uk
 heinonline.org
+heise.de
 heise360181.buzz
 heise360182.buzz
 helf.ac.uk
@@ -16772,6 +16778,7 @@ infogov.ac.uk
 infolinker.com.tw
 infoq.jp
 inform25.ac.uk
+informat.ro
 information-systems.ac.uk
 informedchoices.ac.uk
 informer.com
@@ -18278,6 +18285,7 @@ karabako-gmo.com
 karafarinbank.ir
 karayou.com
 kards.com
+kardz.com
 karechat.ai
 karinahart.com
 karing.app
@@ -20005,6 +20013,7 @@ maomiav.one
 maomiav.top
 map-software.com
 mapbox.com
+mapcarta.com
 mapguide.com
 maple.finance
 maplew.com
@@ -23228,6 +23237,7 @@ norvikbank.ru
 norwichresearchpark.ac.uk
 nos.nl
 nostr.build
+nostr.com
 nostr.land
 nostr.wine
 note.com
@@ -23773,6 +23783,7 @@ odnoklassniki.lv
 odnoklassniki.ru
 odnoklassniki.tj
 odysee.com
+odysseia.site
 oed.com
 oekakiskey.com
 oen.tw
@@ -24491,6 +24502,7 @@ paramount.com
 paramountplus.com
 parastorage.com
 pardot.com
+pari.cafe
 park-college.ac.uk
 park-now.com
 parkansky.com
@@ -28036,6 +28048,7 @@ sellclassics.com
 sellercommunity.com
 sellyoak.ac.uk
 selsey.ac.uk
+semafor.com
 semanticaudio.ac.uk
 semanticscholar.org
 sena.co.kr
@@ -29556,6 +29569,7 @@ ssplive.pw
 sspro.ml
 ssr.tools
 ssrcloud.org
+ssrn.com
 ssrpass.pw
 ssrshare.com
 ssrshare.us
@@ -30333,6 +30347,7 @@ synologydownload.com
 synologyupdate.com
 synsym.ac.uk
 syntheticbiology.ac.uk
+synthid.com
 syntx.ai
 syosetu.com
 sysinternals.com
@@ -34033,6 +34048,7 @@ wapedia.mobi
 waplog.com
 wapm.io
 waqi.info
+war.gov
 waranlov.com
 warddogs.com
 warehouse.domains

@@ -1194,6 +1194,7 @@ airbnb.tools
 airbnb.travel
 airconsole.com
 aircrack-ng.org
+airforce.com
 airgonetworks.com
 airgunstudio.com
 airhorn.solutions
@@ -6633,6 +6634,7 @@ deepmind.google
 deepwiki.com
 deepwiki.org
 deezer.com
+defense.gov
 definebabe.com
 definefetish.com
 degruyter.com
@@ -7264,6 +7266,7 @@ dogfart.com
 dogfartnetwork.com
 dogmovie.net
 dogofcum.com
+dogpile.com
 dogspics.net
 doh.sb
 doi.info
@@ -8478,6 +8481,7 @@ eyevio.jp
 eyny.com
 ezpc.tk
 ezpeer.com
+ezsub.com
 ezua.com
 f-dro1d.org
 f-droid.com
@@ -11121,6 +11125,7 @@ hacg.in
 hacg.li
 hacg.me
 hacg.red
+hack.chat
 hackasaurus.org
 hacken.cc
 hacker.org
@@ -11366,6 +11371,7 @@ heijidi.life
 heiliao.com
 heiliao88.com
 heinonline.org
+heise.de
 heise360181.buzz
 heise360182.buzz
 helixstudios.net
@@ -12821,6 +12827,7 @@ info-graf.fr
 infocert.digital
 infocert.it
 infoq.jp
+informat.ro
 informer.com
 informs.org
 infosec.exchange
@@ -14063,6 +14070,7 @@ karabako-gmo.com
 karafarinbank.ir
 karayou.com
 kards.com
+kardz.com
 karechat.ai
 karinahart.com
 karing.app
@@ -15221,6 +15229,7 @@ maomiav.one
 maomiav.top
 map-software.com
 mapbox.com
+mapcarta.com
 mapguide.com
 maple.finance
 maplew.com
@@ -17607,6 +17616,7 @@ norton.com
 norvikbank.ru
 nos.nl
 nostr.build
+nostr.com
 nostr.land
 nostr.wine
 note.com
@@ -17937,6 +17947,7 @@ odnoklassniki.lv
 odnoklassniki.ru
 odnoklassniki.tj
 odysee.com
+odysseia.site
 oed.com
 oekakiskey.com
 oen.tw
@@ -18503,6 +18514,7 @@ paramount.com
 paramountplus.com
 parastorage.com
 pardot.com
+pari.cafe
 park-now.com
 parkansky.com
 parkinfo.com
@@ -21155,6 +21167,7 @@ selfloversworld.com
 selkombank.ru
 sellclassics.com
 sellercommunity.com
+semafor.com
 semanticscholar.org
 sendsmtp.com
 sendspace.com
@@ -22308,6 +22321,7 @@ ssplive.pw
 sspro.ml
 ssr.tools
 ssrcloud.org
+ssrn.com
 ssrpass.pw
 ssrshare.com
 ssrshare.us
@@ -22803,6 +22817,7 @@ synology.com
 synology.me
 synologydownload.com
 synologyupdate.com
+synthid.com
 syntx.ai
 syosetu.com
 sysinternals.com
@@ -25594,6 +25609,7 @@ wapedia.mobi
 waplog.com
 wapm.io
 waqi.info
+war.gov
 waranlov.com
 warddogs.com
 warehouse.domains
